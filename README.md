@@ -278,6 +278,26 @@ python -m analysis.runtime_benchmark \
 
 Add `--focus --hyperparameter 0.1` to measure the contrastive batch path. Runtime measurements use synthetic images and a fixed generation length, controlled by `--max_new_tokens`.
 
+## Citation
+
+If you find our work useful in your research, please cite our paper:
+
+```bibtex
+@inproceedings{park-etal-2026-mitigating,
+    title = {Mitigating Cross-Image Information Leakage in Multi-Image Understanding with Large Vision-Language Models},
+    author = {Park, Yeji and Lee, Minyoung and Chun, Sanghyuk and Choe, Junsuk},
+    booktitle = {Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 2: Short Papers)},
+    month = nov,
+    year = {2026},
+    address = {Hengqin, China},
+    publisher = {Association for Computational Linguistics},
+    url = {https://aclanthology.org/2026.aacl-short.42/},
+    doi = {10.18653/2026.aacl-short.42},
+    pages = {645--663}
+}
+```
+
+
 ## License
 
 This repository is distributed under the [MIT License](LICENSE.md).
